@@ -15,6 +15,7 @@ Table Of Contents
 
     lib/passlib.context-tutorial
     lib/passlib.context
+    lib/passlib.policy
     lib/passlib.apps
     lib/passlib.hosts
 

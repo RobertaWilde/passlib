@@ -36,6 +36,14 @@ want to use a preconfigured generator.
 
 Analysis
 ========
+
+.. seealso::
+
+    :mod:`passlib.strength` provides the newer explainable strength pipeline
+    (password -> entropy estimate -> rule hits -> conclusion) with
+    length/charset-dominated scoring and rejection reasons; its
+    ``evaluate`` API is also re-exported from this module.
+
 .. warning::
 
     *Disclaimer:*

@@ -85,6 +85,20 @@ __all__ = [
     'generate',
     'strength',
     'classify',
+    # new explainable strength pipeline (passlib.strength)
+    'evaluate',
+    'evaluate_many',
+    'strength_bits',
+    'StrengthPolicy',
+    'DEFAULT_POLICY',
+    'StrengthReport',
+    'PasswordFeatures',
+    'EntropyEstimate',
+    'RuleHit',
+    'extract_features',
+    'estimate_entropy',
+    'match_rules',
+    'conclude',
 ]
 
 #=============================================================================
@@ -647,6 +661,27 @@ def classify(symbols, classifications=CLASSIFICATIONS):
             return classification
     else:
        raise ValueError("classifications needs to end with a (None, MAXVAL) tuple")
+
+#=============================================================================
+# explainable strength evaluation pipeline (see passlib.strength)
+#=============================================================================
+# Re-exported so the new length/charset-dominated evaluator is available
+# from the historical strength module as well as ``passlib.strength``.
+from passlib.strength import (  # noqa: E402
+    StrengthPolicy,
+    DEFAULT_POLICY,
+    PasswordFeatures,
+    EntropyEstimate,
+    RuleHit,
+    StrengthReport,
+    extract_features,
+    estimate_entropy,
+    match_rules,
+    conclude,
+    evaluate,
+    evaluate_many,
+    strength_bits,
+)
 
 #=============================================================================
 # eof
